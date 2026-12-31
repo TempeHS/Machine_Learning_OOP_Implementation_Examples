@@ -7,6 +7,5 @@ tensorflow
 pydot
 graphviz
 pillow
-pydotplus
 seaborn
 networkx
