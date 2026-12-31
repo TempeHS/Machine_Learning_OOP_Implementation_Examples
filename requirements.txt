@@ -6,7 +6,6 @@ keras
 tensorflow
 pydot
 graphviz
-pydot-ng
 pillow
 pydotplus
 seaborn
